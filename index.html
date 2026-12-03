@@ -162,7 +162,7 @@ dialog.solo{width:auto;max-width:calc(100vw - 24px)}
 </head>
 <body>
 <a href="#work" class="skip">Skip to work</a>
-<nav class="nav" aria-label="Main"><div class="wrap"><b>Facundo Sibona</b><span class="links" style="display:flex;gap:20px;align-items:center"><a href="#work">Work</a><a href="#recognition">Recognition</a><a href="#about">About</a><a href="#experience">Experience</a><a class="cv btn pri" href="Facundo_Sibona_CV.pdf" target="_blank" rel="noopener">CV</a></span></div></nav>
+<nav class="nav" aria-label="Main"><div class="wrap"><b>Facundo Sibona</b><span class="links" style="display:flex;gap:20px;align-items:center"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#recognition">Recognition</a><a href="#about">About</a><a class="cv btn pri" href="Facundo_Sibona_CV.pdf" target="_blank" rel="noopener">CV</a></span></div></nav>
 
 <header class="band" style="padding-top:clamp(20px,2.5vw,36px)"><div class="wrap sheet">
   <span class="zone" style="top:12px;left:25%">1</span><span class="zone" style="top:12px;left:50%">2</span><span class="zone" style="top:12px;left:75%">3</span>
@@ -171,7 +171,7 @@ dialog.solo{width:auto;max-width:calc(100vw - 24px)}
     <div>
       <div class="who"><img src="img/hero.webp" srcset="img/hero-sm.webp 320w, img/hero.webp 640w" sizes="128px" alt="Facundo Sibona" width="128" height="128"><span>Villa Mercedes, San Luis, Argentina</span></div>
       <h1>Facundo Sibona</h1>
-      <p class="role">Mechatronics engineer <i>·</i> mechanical and machine design</p>
+      <p class="role">Mechatronics engineer <i>·</i> mechanical design of large assemblies, structures and machines</p>
       <p class="lead">I design machines and large mechanical assemblies end to end: from requirements and 3D CAD to manufacturing drawings, assembly and commissioning. I like owning complete systems, improving how the work gets done, and leading small teams: mechanical and structural lead on a lunar rover, and team leader for two NASA Space Apps teams. At Flowserve I also mentored a new engineer.</p>
       <div class="cta">
         <a class="btn pri" href="#work">See my work</a>
@@ -184,7 +184,7 @@ dialog.solo{width:auto;max-width:calc(100vw - 24px)}
   </div>
   <div class="tblock" aria-label="Key facts">
     <div><small>Mechanical and machine design</small><strong>8+ years</strong></div>
-    <div><small>Skid baseplates, pumps up to 450&nbsp;bar</small><strong>~10&nbsp;t</strong></div>
+    <div><small>Skid baseplates I designed (pumps up to 450&nbsp;bar)</small><strong>~10&nbsp;t</strong></div>
     <div><small>Design time with my parametric tool</small><strong>1&nbsp;week&nbsp;→ &lt;1&nbsp;day</strong></div>
     <div><small>Moon Rover Challenge, mechanical lead</small><strong>Finalist</strong></div>
   </div>
@@ -197,20 +197,11 @@ dialog.solo{width:auto;max-width:calc(100vw - 24px)}
   <div class="small" id="minor"></div>
 </div></section>
 
-<section class="band" id="recognition"><div class="wrap">
-  <div class="head"><h2>Challenges and recognition</h2><p>Competitions and programmes I have taken on, often as team leader.</p></div>
-  <div class="rec" id="rec"></div>
-</div></section>
 
-<section class="band stone" id="about"><div class="wrap about">
-  <div>
-    <h2 style="margin-bottom:20px">About me</h2>
-    <p>I enjoy building things and making them better. When a client specification fixes the product, I improve the process instead: the parametric tool I built at Flowserve came from exactly that. I do my best work on whole-system projects, where mechanics, manufacturing and the people involved all have to come together, and I like leading teams through problems without an obvious answer.</p>
-    <p>That is why I am drawn to small companies and startups, where one engineer can own a problem from the first sketch to working hardware. Space has been a constant interest, from the Open Space lunar rover to two NASA Space Apps teams. Industrial work taught me to design to strict client standards, cost and delivery dates, with a practical eye for how things get made.</p>
-    <p>I studied Mechatronics Engineering alongside engineering work: project-based during term, and full time in the holidays and once my coursework was done. I also care about how a product looks and reads: the bottling machine I designed was going to stand in front of the public, so form mattered as much as function. And I enjoy standing up to explain an idea, whether pitching a product, presenting a thesis or speaking at my graduation.</p>
-  </div>
-  <div class="strip" id="strip"></div>
-</div></section>
+
+
+
+
 
 <section class="band" id="experience"><div class="wrap cols">
   <div>
@@ -233,6 +224,21 @@ dialog.solo{width:auto;max-width:calc(100vw - 24px)}
       <dt>Languages</dt><dd>English, fluent (Cambridge FCE, 2016) · Spanish, native</dd>
     </dl>
   </div>
+</div></section>
+
+<section class="band stone" id="recognition"><div class="wrap">
+  <div class="head"><h2>Challenges and recognition</h2><p>Competitions and programmes I have taken on, often as team leader.</p></div>
+  <div class="rec" id="rec"></div>
+</div></section>
+
+<section class="band" id="about"><div class="wrap about">
+  <div>
+    <h2 style="margin-bottom:20px">About me</h2>
+    <p>I enjoy building things and making them better. When a client specification fixes the product, I improve the process instead: the parametric tool I built at Flowserve came from exactly that. I do my best work on whole-system projects, where mechanics, manufacturing and the people involved all have to come together, and I like leading teams through problems without an obvious answer.</p>
+    <p>That is why I am drawn to teams where one engineer can own a problem from the first sketch to working hardware. Space has been a constant interest, from the Open Space lunar rover to two NASA Space Apps teams. Industrial work taught me to design to strict client standards, cost and delivery dates, with a practical eye for how things get made.</p>
+    <p>And I enjoy standing up to explain an idea, whether pitching a product or presenting a project.</p>
+  </div>
+  <div class="strip" id="strip"></div>
 </div></section>
 
 <section class="band contact" id="contact"><div class="wrap">
@@ -259,16 +265,16 @@ const FLOW0=`<svg class="fh" viewBox="0 0 640 400" role="img" aria-label="Workfl
 const FV=`<svg class="fv" viewBox="0 0 320 470" role="img" aria-label="Workflow: data form, then Excel rules, then SolidWorks models regenerate the baseplate and coupling guard" style="background:#fff"><defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3311b"/></marker></defs><g font-family="IBM Plex Sans,Arial,sans-serif" fill="#16181b">${[['Data form','Dimensions, weights, power',1],['Excel rules','Specification rules as formulas',0],['SolidWorks','Linked parametric models',0]].map(([h,t,f],i)=>`<rect x="20" y="${16+i*120}" width="280" height="84" rx="4" fill="${f?'#efede9':'#fff'}" stroke="#16181b" stroke-width="1.5"/><text x="36" y="${48+i*120}" font-size="19" font-weight="700">${h}</text><text x="36" y="${76+i*120}" font-size="15" fill="#5b6068">${t}</text>`).join('')}<g stroke="#b3311b" stroke-width="2.5" marker-end="url(#ar2)"><line x1="160" y1="102" x2="160" y2="132"/><line x1="160" y1="222" x2="160" y2="252"/></g><text x="20" y="392" font-size="17" font-weight="700">Fill in the form: baseplate and</text><text x="20" y="414" font-size="17" font-weight="700">coupling guard regenerate</text><text x="20" y="442" font-size="15" fill="#5b6068">About a week per design became under a day.</text></g></svg>`;
 const FLOW=FLOW0+FV;
 const W=[
-{id:'skids',t:'Pump skid packages for oil & gas',c:'Flowserve · Senior Project Engineer · 2022–2023',img:'skid-pump-card',s:'Owned the full 3D CAD assembly of large pump skids: up to 450 bar, on baseplates of around 10 tonnes.',
+{id:'skids',t:'Pump skid packages for oil & gas',c:'Flowserve · Senior Project Engineer · 2022–2023',img:'skid-pump-card',s:'Owned the full 3D CAD assembly of large pump skids (up to 450 bar, ~10 t baseplates) and developed the baseplate design against structural and modal results from our analysis engineer.',
  prob:'Each skid integrates baseplate, coupling, pump, motor, lube oil system, seal cooling, piping, instrumentation and cabling, all to strict client specifications and delivery dates.',
- did:['Owned the complete 3D CAD assembly of each skid, integrating every subsystem on one baseplate.','Designed baseplates and couplings, including tapered, hydraulically fitted interference couplings: calculated the interference fits, allowing for material deformation, and specified fits and tolerances on the drawings.','Iterated baseplate designs on structural and modal (resonance) results in ANSYS; our analysis engineer ran the studies and I developed the design.','Produced 10+ deliverables per project (3D model, general arrangement, baseplate drawing, piping fabrication drawings, P&ID, instrument list), revision-controlled and peer-checked, with up to five projects in parallel.','Onboarded and mentored a new engineer over several months.'],
+ did:['Owned the complete 3D CAD assembly of each skid, integrating every subsystem on one baseplate.','Iterated baseplate designs on structural and modal (resonance) results in ANSYS; our analysis engineer ran the studies and I developed the design.','Designed baseplates and couplings, including tapered, hydraulically fitted interference couplings: calculated the interference fits, allowing for material deformation, and specified fits and tolerances on the drawings.','Produced 10+ deliverables per project (3D model, general arrangement, baseplate drawing, piping fabrication drawings, P&ID, instrument list), revision-controlled and peer-checked, with up to five projects in parallel.','Onboarded and mentored a new engineer over several months.'],
  tools:'SolidWorks · AutoCAD · Excel',res:'Complete, checked design packages for each skid, from 3D model to fabrication drawings.',
  g:[['hero-skid','Assembled skid in the workshop (logos and nameplates blurred)'],['skid-iso','Isometric view of the full skid assembly'],['skid-front','Front elevation'],['skid-back','Rear elevation'],['skid-baseplate','Fabricated baseplate in the workshop'],['skid-assembled','Assembled skid in the workshop (nameplate blurred)']],note:'Images are general views only; drawings and client data are company property.'},
-{id:'rover',t:'Lunar rover: chassis, legs and drivetrain',c:'Open Space Moon Rover Challenge · 2021 · Finalist',img:'rover-34',s:'Led the mechanical and structural design of a lunar rover of up to 2 kg, with FEA in Autodesk Inventor.',
+{id:'rover',t:'Lunar rover: chassis, legs and drivetrain',c:'Open Space Moon Rover Challenge · 2021 · Finalist',img:'rover-cover',s:'Led the mechanical and structural design of a lunar rover of up to 2 kg, with FEA in Autodesk Inventor.',
  prob:'Open Space is a space programme for young people, with partners including Satellogic and INVAP. The challenge: design a lunar rover with a mass of up to 2 kg.',
  did:['Led the mechanical and structural design: chassis and legs.','Selected the motors and designed the drivetrain.','Checked the structure with finite element analysis in Autodesk Inventor.'],
- tools:'Autodesk Inventor (CAD, FEA, rendering)',res:'Our team reached the final.',
- g:[['rover-34','Three-quarter view'],['rover-side','Side view: chassis and legs'],['rover-front','Front view'],['rover-rear','Rear three-quarter view']]},
+ tools:'Autodesk Inventor (CAD, FEA, rendering)',res:'Our team reached the final with a rover designed to a 2 kg mass limit.',
+ g:[['rover-cover','Rover overview'],['rover-34','Three-quarter view'],['rover-side','Side view: chassis and legs'],['rover-front','Front view'],['rover-rear','Rear three-quarter view']]},
 {id:'automation',t:'Parametric design tool for baseplates',c:'Flowserve · 2022–2023',svg:FLOW,s:'Turned a week of repetitive modelling into under a day by linking the specification rules in Excel to the 3D models.',
  prob:'Every project needed a new baseplate and coupling guard modelled to the client specifications. The work was repetitive and took about a week per design.',
  did:['Captured the rules from the specifications in an Excel workbook linked to the SolidWorks models of the baseplate and the coupling guard.','Built a simple form: filling in dimensions, weights and power ratings regenerated the design automatically.'],
@@ -304,10 +310,10 @@ const M=[
 const R=[
 {img:'nasa-2026-team',ci:'nasa-2026-team-sq',links:[['https://nasa-space-challenge-seven.vercel.app/','Project site'],['https://www.youtube.com/watch?v=4lr_IZHn3IA','Project video']],tag:'Global Nominee · 1st place locally · Team leader',t:'NASA Space Apps Challenge 2026',p:'First place at my venue, the largest local event in Latin America, with “Water-risk-based crop rotation”: estimating groundwater from NASA satellite data to recommend crops and help mitigate flooding.'},
 {img:'nasa-2025-team',ci:'nasa-2025-team-sq',tag:'Global Nominee · 2nd place locally · Team leader',t:'NASA Space Apps Challenge 2025',p:'Characterising snowpack condition with SAR satellite data to anticipate snowmelt. I led a different team, which was also named Global Nominee.'},
-{img:'award-innova',ci:'award-innova-sq',links:[['https://noticias.ulp.edu.ar/tecnologia/entregaron-el-premio-a-la-innovacion-sanluisena-6836','News article (in Spanish)']],tag:'Overall winner · Premio a la Innovación Sanluiseña 2025',t:'HARDuino, my thesis project',p:'An open-source industrial PLC to make automation more accessible. The award came with an office at the San Luis Knowledge Industry Park, business-model training and contact with industry, where the idea grew into KAIROX.'},
+{img:'award-innova',ci:'award-innova-sq',links:[['https://noticias.ulp.edu.ar/tecnologia/entregaron-el-premio-a-la-innovacion-sanluisena-6836','News article (in Spanish)']],tag:'Premio a la Innovación Sanluiseña 2025 · San Luis, Argentina',t:'HARDuino: Innovation Award winner',p:'An open-source industrial PLC to make automation more accessible. The award came with an office at the San Luis Knowledge Industry Park, business-model training and contact with industry, where the idea grew into KAIROX.'},
 {img:'naves-demo',ci:'naves-demo-sq',tag:'Selected with KAIROX',t:'NAVES, IAE Business School',p:'Advanced entrepreneurship programme covering leadership, problem analysis and teamwork.'}
 ];
-const S=[['talk-innova','talk-innova','Presenting at the Provincial Innovation Award'],['kairox-install-43','kairox-install','Commissioning a KAIROX unit on site'],['graduation-speech','graduation-speech','Speaking at my graduation'],['nasa-2026-work-43','nasa-2026-work','With my team at NASA Space Apps 2026']];
+const S=[['talk-innova','talk-innova','Presenting at the Provincial Innovation Award'],['kairox-install-43','kairox-install','Commissioning a KAIROX unit on site'],['naves-pitch','naves-pitch','Pitching KAIROX at NAVES Argentina 2026'],['nasa-2026-work-43','nasa-2026-work','With my team at NASA Space Apps 2026']];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pic=(n,a,fit,pos)=>`<img src="img/${n}-sm.webp" alt="${esc(a)}" loading="lazy" decoding="async"${fit?' class="fit"':''}${pos?` style="object-position:${pos}"`:''}>`;
 const card=w=>`<button class="card" data-id="${w.id}" aria-haspopup="dialog">${w.img?`<div class="pic">${pic(w.img,w.t,w.fit,w.pos)}</div>`:w.svg?`<div class="pic">${w.svg}</div>`:''}<div class="txt"><h3>${esc(w.t)}</h3><div class="ctx">${esc(w.c)}</div><p>${esc(w.s)}</p>${w.g.length?'<span class="more">View project →</span>':''}</div></button>`;
