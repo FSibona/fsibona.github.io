@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facundo Sibona</title>
+<meta name="description" content="Facundo Sibona, mechatronics engineer focused on mechanical and machine design: large CAD assemblies, machines and steel structures, from concept to manufacturing drawings.">
+<meta property="og:title" content="Facundo Sibona · Mechanical and machine design">
+<meta property="og:description" content="Portfolio: pump skid packages, design automation, a lunar rover, steel structures, robotic cells and water treatment machines.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-skid.webp" imagesrcset="img/hero-skid-sm.webp 440w, img/hero-skid.webp 580w" imagesizes="(max-width:900px) 92vw, 520px">
+<style>
+/* VOICE work: a calm, exact engineering portfolio read by engineers
+   IDEA a drawing sheet: thin frame with zone marks, the facts in a title block
+   PICTURE a real pump skid on the shop floor, then each project's own photos, renders and drawings
+   COLOUR neutral graphite ground (fixed for every viewer), white text; KAIROX blue (#1560a8 and a lighter tint) only for things you can click
+   TYPE IBM Plex Sans (shared with the KAIROX brand), weight contrast only
+   LAYOUT laptop: name + intro left, skid right, title block across; phone: name, skid, facts, buttons */
+:root{color-scheme:dark;--bg:#14181b;--ink:#eef1f2;--mute:#a6b0b4;--line:#2d3539;--stone:#191e21;--card:#1d2327;--paper:#f6f7f7;--acc:#62aeee;--acc2:#9ccdf6;--btn:#1560a8;--btn2:#1d74c6;--deep:#0f1214}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+img,video{max-width:100%;display:block}
+a{color:var(--acc);text-underline-offset:3px}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,38px);font-weight:700}
+h3{font-size:19px;font-weight:600;letter-spacing:-.01em}
+p{margin:0 0 .9em}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,5vw,72px) max(5vw,16px)}
+.stone{background:var(--stone)}
+.lead{font-size:17px;color:var(--mute);max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:1.5px solid var(--ink);border-radius:4px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;background:transparent;cursor:pointer;font-family:inherit}
+.btn.pri{background:var(--btn);border-color:var(--btn);color:#fff}
+.btn:hover{border-color:var(--acc);color:var(--acc)}
+.btn.pri:hover{background:var(--btn2);border-color:var(--btn2);color:#fff}
+.btn:not(.pri):hover{border-color:var(--acc);color:var(--acc)}
+.btn:focus-visible,.card:focus-visible,.nav a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+/* nav */
+.skip{position:absolute;left:-999px;top:8px;z-index:9;background:var(--ink);color:var(--bg);padding:10px 14px}
+.skip:focus{left:8px}
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;padding:0 max(5vw,16px);max-width:none}
+.nav b{font-weight:700;margin-right:auto;white-space:nowrap}
+.nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}
+.nav a:hover{color:var(--acc)}
+a:hover{color:var(--acc2)}
+/* hero sheet */
+.sheet{position:relative;border:1.5px solid var(--mute);padding:clamp(20px,2.8vw,36px);background:var(--bg)}
+.sheet::before{content:"";position:absolute;inset:6px;border:1px solid var(--line);pointer-events:none}
+.zone{position:absolute;font-size:11px;color:var(--mute);line-height:1}
+.hero{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:center;position:relative}
+.who{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+.who img{width:128px;height:128px;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
+.who span{color:var(--mute);font-size:15px}
+h1{font-size:clamp(40px,4.6vw,56px);font-weight:700}
+.role{font-size:clamp(18px,1.8vw,21px);font-weight:500;margin:10px 0 18px}
+.role i{font-style:normal;color:var(--mute)}
+.shot{justify-self:end;max-width:520px;width:100%}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.shot{margin:0}
+.shot img{width:100%;height:auto;background:var(--paper);border-radius:2px}
+.shot figcaption,.cap{font-size:13px;color:var(--mute);margin-top:8px}
+.tblock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1.5px solid var(--mute);margin-top:clamp(22px,3vw,36px)}
+.tblock div{padding:12px 16px;border-left:1px solid var(--line);display:flex;flex-direction:column}
+.tblock strong{margin-top:auto}
+.tblock div:first-child{border-left:0}
+.tblock small{display:block;font-size:13px;color:var(--mute)}
+.tblock strong{color:var(--ink);display:block;font-size:clamp(20px,2.2vw,26px);font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+/* section heads */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px;align-items:end;margin-bottom:28px}
+.head p{color:var(--mute);margin:0}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card{display:flex;flex-direction:column;text-align:left;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:0;cursor:pointer;overflow:hidden;transition:border-color .15s}
+.card:hover{border-color:var(--acc)}
+.card .pic{aspect-ratio:16/10;background:var(--paper);overflow:hidden;border-bottom:1px solid var(--line)}
+.card .pic img,.card .pic svg{width:100%;height:100%;object-fit:cover}
+.card .pic img.fit{object-fit:contain;padding:10px}
+.card .txt{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.ctx{font-size:14px;color:var(--mute)}
+.card p{margin:0}
+.more{margin-top:auto;padding-top:6px;font-weight:600;font-size:14px;color:var(--acc)}
+.small{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.small .card .pic{aspect-ratio:16/9}
+.small .card .txt{padding:14px 16px 16px}
+.small h3{font-size:17px}
+/* recognition */
+.rec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.rc{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--card)}
+.rc .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:14px;font-weight:600}
+.rc .zoom{display:block;padding:0;border:0;background:none;cursor:zoom-in;height:100%;position:relative;min-height:240px}
+.rc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.rc .txt{padding:18px 20px;align-self:center}
+.rc .tag{font-size:14px;font-weight:500;color:var(--mute);margin-bottom:6px}
+.rc p{font-size:15px;margin:8px 0 0}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.about p{font-size:17px}
+.strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.strip figure{margin:0}
+.strip .zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.strip img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px}
+.strip figcaption{font-size:13px;color:var(--mute);margin-top:5px}
+/* experience */
+.cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.xp{list-style:none;margin:0;padding:0}
+.xp li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:14px 0;border-top:1px solid var(--line)}
+.xp li:last-child{border-bottom:1px solid var(--line)}
+.xp b{font-weight:600}
+.xp .d{color:var(--mute);font-size:14px;white-space:nowrap;text-align:right}
+.xp .n{grid-column:1/-1;color:var(--mute);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 24px;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);border-radius:3px;padding:4px 10px;font-size:14px}
+dl{margin:0}dt{font-weight:600;margin-top:12px}dd{margin:2px 0 0;color:var(--mute)}
+/* contact */
+.contact{background:var(--deep);color:var(--ink);border-top:1px solid var(--line)}
+.contact a{color:inherit}
+.contact .btn:hover{border-color:var(--acc);color:var(--acc)}
+.contact p{opacity:.82}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:clamp(20px,3vw,30px);font-weight:600;overflow-wrap:anywhere}
+footer{font-size:13px;opacity:.7;margin-top:32px}
+/* dialog */
+dialog{width:min(1100px,calc(100vw - 24px));max-height:calc(100svh - 24px);padding:0;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgb(4 8 14/.78)}
+.dlg{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+.dtop{grid-column:1/-1;display:flex;align-items:flex-start;gap:16px;padding:20px 22px 14px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:2}
+.dtop div{flex:1}
+.dtop h3{font-size:clamp(21px,2.4vw,27px);font-weight:700}
+.x{flex:none;width:44px;height:44px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink);font-size:22px;cursor:pointer}
+.gal{padding:18px 22px;border-right:1px solid var(--line)}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;scrollbar-width:thin}
+.slide{flex:0 0 100%;scroll-snap-align:start;margin:0}
+.slide .frame{background:var(--paper);height:clamp(240px,46vh,460px);display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.slide img,.slide video,.slide svg{max-height:100%;max-width:100%;width:auto;height:auto;object-fit:contain}
+.slide svg{width:100%;height:100%}
+.gnav[hidden]{display:none}
+.gnav{display:flex;align-items:center;gap:10px;margin-top:10px}
+.gnav span{flex:1;font-size:13px;color:var(--mute)}
+.gnav button{width:44px;height:44px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
+.info{padding:18px 22px 24px}
+.info h4{font-size:14px;font-weight:700;color:var(--ink);margin:18px 0 4px;padding-top:12px;border-top:1px solid var(--line)}
+.info h4:first-child{margin-top:0;padding-top:0;border-top:0}
+.info p,.info li{font-size:15px}
+.info ul{margin:0;padding-left:18px}
+.info li{margin-bottom:5px}
+.solo .dlg{grid-template-columns:1fr}.solo .gal{border:0}.solo .info{display:none}
+dialog.solo{width:auto;max-width:calc(100vw - 24px)}
+.solo .slide .frame{height:auto;max-height:80svh;background:none;border:0;aspect-ratio:auto}
+.solo .slide img{max-height:78svh}
+.solo .cap{display:none}
+.fv{display:none}
+.vlink{font-size:13px;margin-left:6px}
+.note{font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px;margin-top:16px}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.tblock{grid-template-columns:repeat(2,minmax(0,1fr))}.tblock div:nth-child(3){border-left:0}.tblock div:nth-child(n+3){border-top:1px solid var(--line)}.dlg{grid-template-columns:1fr}.gal{border-right:0;border-bottom:1px solid var(--line)}.small{grid-template-columns:repeat(2,minmax(0,1fr))}.rec{grid-template-columns:1fr}.about,.cols,.head{grid-template-columns:1fr}.nav .links a:not(.cv){display:none}}
+@media(max-width:600px){.who img{width:104px;height:104px}.fh{display:none}.fv{display:block}.grid,.small{grid-template-columns:1fr}.rc{grid-template-columns:1fr}.rc .zoom{min-height:0}.rc img{position:static;aspect-ratio:16/10}.card .pic .fh{display:block}.card .pic .fv{display:none}.tblock strong{font-size:19px}.xp li{grid-template-columns:1fr}.xp .d{text-align:left}.slide .frame{height:auto;aspect-ratio:4/3}.zone{display:none}.sheet{border:0;padding:0}.sheet::before{display:none}.tblock strong{white-space:normal}.dtop{padding:14px 16px 10px}.gal,.info{padding:14px 16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
+</head>
+<body>
+<a href="#work" class="skip">Skip to work</a>
+<nav class="nav" aria-label="Main"><div class="wrap"><b>Facundo Sibona</b><span class="links" style="display:flex;gap:20px;align-items:center"><a href="#work">Work</a><a href="#recognition">Recognition</a><a href="#about">About</a><a href="#experience">Experience</a><a class="cv btn pri" href="Facundo_Sibona_CV.pdf" target="_blank" rel="noopener">CV</a></span></div></nav>
+
+<header class="band" style="padding-top:clamp(20px,2.5vw,36px)"><div class="wrap sheet">
+  <span class="zone" style="top:12px;left:25%">1</span><span class="zone" style="top:12px;left:50%">2</span><span class="zone" style="top:12px;left:75%">3</span>
+  <span class="zone" style="left:12px;top:33%">A</span><span class="zone" style="left:12px;top:66%">B</span>
+  <div class="hero">
+    <div>
+      <div class="who"><img src="img/hero.webp" srcset="img/hero-sm.webp 320w, img/hero.webp 640w" sizes="128px" alt="Facundo Sibona" width="128" height="128"><span>Villa Mercedes, San Luis, Argentina</span></div>
+      <h1>Facundo Sibona</h1>
+      <p class="role">Mechatronics engineer <i>·</i> mechanical and machine design</p>
+      <p class="lead">I design machines and large mechanical assemblies end to end: from requirements and 3D CAD to manufacturing drawings, assembly and commissioning. I like owning complete systems, improving how the work gets done, and leading small teams: mechanical and structural lead on a lunar rover, and team leader for two NASA Space Apps teams. At Flowserve I also mentored a new engineer.</p>
+      <div class="cta">
+        <a class="btn pri" href="#work">See my work</a>
+        <a class="btn" href="https://www.linkedin.com/in/facundo-sibona/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="Facundo_Sibona_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+        <a class="btn" href="mailto:facusibona97@gmail.com">Email</a>
+      </div>
+    </div>
+    <figure class="shot"><img src="img/hero-skid.webp" srcset="img/hero-skid-sm.webp 440w, img/hero-skid.webp 580w" sizes="(max-width:900px) 92vw, 520px" alt="Assembled oil and gas pump skid on the workshop floor: pump, piping, filters and instrumentation on a fabricated baseplate" width="580" height="580" fetchpriority="high"><figcaption>An oil &amp; gas pump skid at Flowserve whose full 3D assembly I owned. Logos and nameplates blurred.</figcaption></figure>
+  </div>
+  <div class="tblock" aria-label="Key facts">
+    <div><small>Mechanical and machine design</small><strong>8+ years</strong></div>
+    <div><small>Skid baseplates, pumps up to 450&nbsp;bar</small><strong>~10&nbsp;t</strong></div>
+    <div><small>Design time with my parametric tool</small><strong>1&nbsp;week&nbsp;→ &lt;1&nbsp;day</strong></div>
+    <div><small>Moon Rover Challenge, mechanical lead</small><strong>Finalist</strong></div>
+  </div>
+</div></header>
+
+<section class="band stone" id="work"><div class="wrap">
+  <div class="head"><h2>Selected work</h2><p>Machines, large assemblies and structures I have designed. Open a project for the problem, my part in it, the tools and the outcome.</p></div>
+  <div class="grid" id="featured"></div>
+  <h3 style="margin-top:44px">Also designed</h3>
+  <div class="small" id="minor"></div>
+</div></section>
+
+<section class="band" id="recognition"><div class="wrap">
+  <div class="head"><h2>Challenges and recognition</h2><p>Competitions and programmes I have taken on, often as team leader.</p></div>
+  <div class="rec" id="rec"></div>
+</div></section>
+
+<section class="band stone" id="about"><div class="wrap about">
+  <div>
+    <h2 style="margin-bottom:20px">About me</h2>
+    <p>I enjoy building things and making them better. When a client specification fixes the product, I improve the process instead: the parametric tool I built at Flowserve came from exactly that. I do my best work on whole-system projects, where mechanics, manufacturing and the people involved all have to come together, and I like leading teams through problems without an obvious answer.</p>
+    <p>That is why I am drawn to small companies and startups, where one engineer can own a problem from the first sketch to working hardware. Space has been a constant interest, from the Open Space lunar rover to two NASA Space Apps teams. Industrial work taught me to design to strict client standards, cost and delivery dates, with a practical eye for how things get made.</p>
+    <p>I studied Mechatronics Engineering alongside engineering work: project-based during term, and full time in the holidays and once my coursework was done. I also care about how a product looks and reads: the bottling machine I designed was going to stand in front of the public, so form mattered as much as function. And I enjoy standing up to explain an idea, whether pitching a product, presenting a thesis or speaking at my graduation.</p>
+  </div>
+  <div class="strip" id="strip"></div>
+</div></section>
+
+<section class="band" id="experience"><div class="wrap cols">
+  <div>
+    <h2 style="margin-bottom:18px">Experience</h2>
+    <ul class="xp">
+      <li><b>KAIROX · Founder and independent engineer</b><span class="d">Apr 2023 – present</span><span class="n">KAIROX: a controller with remote alerts for reverse osmosis plants; I designed the enclosure and system architecture, and four units are in operation. Plant-scale piping routing and machine drawings for NXT Process (Canada), remotely. PLC/HMI systems for bottling, reverse osmosis and packaging machines.</span></li>
+      <li><b>Flowserve · Senior Project Engineer, Pumping Systems</b><span class="d">Feb 2022 – Mar 2023</span><span class="n">Full CAD ownership of large oil &amp; gas pump skids; baseplates and couplings; parametric design tool; mentoring.</span></li>
+      <li><b>Autosal SA · Process Engineer</b><span class="d">Jul 2021 – Feb 2022</span><span class="n">Robotic milling cell upgrade and a Cartesian gantry design for a home appliance plant.</span></li>
+      <li><b>Tratamientos de Agua SAS · Design Engineer</b><span class="d">Apr 2018 – Jun 2021</span><span class="n">Industrial reverse osmosis systems, a water purification and bottling machine and an ozone generator.</span></li>
+      <li><b>Cannon Puntana SA · Design Engineer</b><span class="d">Nov 2017 – Mar 2018</span><span class="n">Machinery installation and upgrades; steel structure and walkway for a tank storage area.</span></li>
+    </ul>
+  </div>
+  <div>
+    <h3>Tools and skills</h3>
+    <ul class="chips"><li>SolidWorks</li><li>Autodesk Inventor</li><li>AutoCAD 2D and 3D</li><li>Autodesk Advance Steel</li><li>Large, complex CAD assemblies</li><li>Manufacturing drawings</li><li>Fits and tolerances</li><li>Parametric design automation</li><li>Design for manufacturing</li><li>Prototyping and iterative design</li><li>Technical leadership and mentoring</li></ul>
+    <h3>Education and languages</h3>
+    <dl>
+      <dt>Mechatronics Engineering</dt><dd>Universidad Nacional de San Luis, Argentina · 2024</dd>
+      <dt>Technician in Electromechanical Equipment and Installations</dt><dd>Escuela N° 15 Ing. Agustín Mercau · 2015</dd>
+      <dt>Languages</dt><dd>English, fluent (Cambridge FCE, 2016) · Spanish, native</dd>
+    </dl>
+  </div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <h2 style="margin-bottom:14px">Get in touch</h2>
+  <p>Happy to talk about mechanical design, a role or a project.</p>
+  <p class="mail">facusibona97@gmail.com <button class="btn" id="copy" type="button" style="vertical-align:middle;margin-left:8px">Copy</button></p>
+  <div class="cta">
+    <a class="btn pri" href="mailto:facusibona97@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/facundo-sibona/" target="_blank" rel="noopener">linkedin.com/in/facundo-sibona</a>
+    <a class="btn" href="Facundo_Sibona_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+  </div>
+  <footer>Facundo Sibona · Villa Mercedes, San Luis, Argentina. Company images are limited to general views; drawing title blocks and client details have been removed.</footer>
+</div></section>
+
+<dialog id="dlg" aria-labelledby="dt"><div class="dlg">
+  <div class="dtop"><div><h3 id="dt"></h3><div class="ctx" id="dc"></div></div><button class="x" id="dx" aria-label="Close">×</button></div>
+  <div class="gal"><div class="track" id="tr" tabindex="0" aria-label="Gallery"></div><div class="gnav"><button id="gp" aria-label="Previous image">←</button><span id="gc"></span><button id="gn" aria-label="Next image">→</button></div></div>
+  <div class="info" id="di"></div>
+</div></dialog>
+
+<script>
+{
+const FLOW0=`<svg class="fh" viewBox="0 0 640 400" role="img" aria-label="Workflow: a data form feeds rules in Excel, which drive the SolidWorks models of the baseplate and coupling guard" style="background:#fff"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3311b"/></marker></defs><g font-family="IBM Plex Sans,Arial,sans-serif" fill="#16181b"><rect x="24" y="60" width="170" height="210" rx="4" fill="#efede9" stroke="#16181b" stroke-width="1.5"/><text x="40" y="92" font-size="17" font-weight="700">Data form</text><g font-size="14" fill="#5b6068"><text x="40" y="126">Dimensions</text><text x="40" y="152">Weights</text><text x="40" y="178">Power ratings</text></g><g fill="#fff" stroke="#d5d2cc"><rect x="40" y="196" width="138" height="16"/><rect x="40" y="220" width="138" height="16"/><rect x="40" y="244" width="96" height="16"/></g><rect x="236" y="60" width="170" height="210" rx="4" fill="#fff" stroke="#16181b" stroke-width="1.5"/><text x="252" y="92" font-size="17" font-weight="700">Excel rules</text><g font-size="14" fill="#5b6068"><text x="252" y="126">Specification</text><text x="252" y="146">rules captured</text><text x="252" y="166">as formulas</text></g><g stroke="#d5d2cc">${[0,1,2,3,4].map(i=>`<line x1="252" x2="390" y1="${190+i*16}" y2="${190+i*16}"/>`).join('')}<line x1="300" x2="300" y1="182" y2="254"/><line x1="346" x2="346" y1="182" y2="254"/></g><rect x="448" y="60" width="170" height="210" rx="4" fill="#fff" stroke="#16181b" stroke-width="1.5"/><text x="464" y="92" font-size="17" font-weight="700">SolidWorks</text><g font-size="14" fill="#5b6068"><text x="464" y="126">Linked</text><text x="464" y="146">parametric models</text></g><path d="M470 232 L560 200 L604 216 L514 248 Z" fill="#e7e4df" stroke="#16181b"/><path d="M470 232 L470 244 L514 260 L514 248" fill="#cfcac2" stroke="#16181b"/><path d="M514 260 L604 228 L604 216" fill="#ddd8d0" stroke="#16181b"/><g stroke="#b3311b" stroke-width="2.5" marker-end="url(#ar)"><line x1="196" y1="165" x2="232" y2="165"/><line x1="408" y1="165" x2="444" y2="165"/></g><text x="24" y="318" font-size="16" font-weight="700">Fill in the form → baseplate and coupling guard regenerate</text><text x="24" y="344" font-size="14" fill="#5b6068">About one week of modelling per design became under a day.</text></g></svg>`;
+const FV=`<svg class="fv" viewBox="0 0 320 470" role="img" aria-label="Workflow: data form, then Excel rules, then SolidWorks models regenerate the baseplate and coupling guard" style="background:#fff"><defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3311b"/></marker></defs><g font-family="IBM Plex Sans,Arial,sans-serif" fill="#16181b">${[['Data form','Dimensions, weights, power',1],['Excel rules','Specification rules as formulas',0],['SolidWorks','Linked parametric models',0]].map(([h,t,f],i)=>`<rect x="20" y="${16+i*120}" width="280" height="84" rx="4" fill="${f?'#efede9':'#fff'}" stroke="#16181b" stroke-width="1.5"/><text x="36" y="${48+i*120}" font-size="19" font-weight="700">${h}</text><text x="36" y="${76+i*120}" font-size="15" fill="#5b6068">${t}</text>`).join('')}<g stroke="#b3311b" stroke-width="2.5" marker-end="url(#ar2)"><line x1="160" y1="102" x2="160" y2="132"/><line x1="160" y1="222" x2="160" y2="252"/></g><text x="20" y="392" font-size="17" font-weight="700">Fill in the form: baseplate and</text><text x="20" y="414" font-size="17" font-weight="700">coupling guard regenerate</text><text x="20" y="442" font-size="15" fill="#5b6068">About a week per design became under a day.</text></g></svg>`;
+const FLOW=FLOW0+FV;
+const W=[
+{id:'skids',t:'Pump skid packages for oil & gas',c:'Flowserve · Senior Project Engineer · 2022–2023',img:'skid-pump-card',s:'Owned the full 3D CAD assembly of large pump skids: up to 450 bar, on baseplates of around 10 tonnes.',
+ prob:'Each skid integrates baseplate, coupling, pump, motor, lube oil system, seal cooling, piping, instrumentation and cabling, all to strict client specifications and delivery dates.',
+ did:['Owned the complete 3D CAD assembly of each skid, integrating every subsystem on one baseplate.','Designed baseplates and couplings, including tapered, hydraulically fitted interference couplings: calculated the interference fits, allowing for material deformation, and specified fits and tolerances on the drawings.','Iterated baseplate designs on structural and modal (resonance) results in ANSYS; our analysis engineer ran the studies and I developed the design.','Produced 10+ deliverables per project (3D model, general arrangement, baseplate drawing, piping fabrication drawings, P&ID, instrument list), revision-controlled and peer-checked, with up to five projects in parallel.','Onboarded and mentored a new engineer over several months.'],
+ tools:'SolidWorks · AutoCAD · Excel',res:'Complete, checked design packages for each skid, from 3D model to fabrication drawings.',
+ g:[['hero-skid','Assembled skid in the workshop (logos and nameplates blurred)'],['skid-iso','Isometric view of the full skid assembly'],['skid-front','Front elevation'],['skid-back','Rear elevation'],['skid-baseplate','Fabricated baseplate in the workshop'],['skid-assembled','Assembled skid in the workshop (nameplate blurred)']],note:'Images are general views only; drawings and client data are company property.'},
+{id:'rover',t:'Lunar rover: chassis, legs and drivetrain',c:'Open Space Moon Rover Challenge · 2021 · Finalist',img:'rover-34',s:'Led the mechanical and structural design of a lunar rover of up to 2 kg, with FEA in Autodesk Inventor.',
+ prob:'Open Space is a space programme for young people, with partners including Satellogic and INVAP. The challenge: design a lunar rover with a mass of up to 2 kg.',
+ did:['Led the mechanical and structural design: chassis and legs.','Selected the motors and designed the drivetrain.','Checked the structure with finite element analysis in Autodesk Inventor.'],
+ tools:'Autodesk Inventor (CAD, FEA, rendering)',res:'Our team reached the final.',
+ g:[['rover-34','Three-quarter view'],['rover-side','Side view: chassis and legs'],['rover-front','Front view'],['rover-rear','Rear three-quarter view']]},
+{id:'automation',t:'Parametric design tool for baseplates',c:'Flowserve · 2022–2023',svg:FLOW,s:'Turned a week of repetitive modelling into under a day by linking the specification rules in Excel to the 3D models.',
+ prob:'Every project needed a new baseplate and coupling guard modelled to the client specifications. The work was repetitive and took about a week per design.',
+ did:['Captured the rules from the specifications in an Excel workbook linked to the SolidWorks models of the baseplate and the coupling guard.','Built a simple form: filling in dimensions, weights and power ratings regenerated the design automatically.'],
+ tools:'SolidWorks · Excel',res:'Design time cut from about one week to under a day.',
+ g:[['svg:flow','How the tool works (diagram; the tool itself is company property)']]},
+{id:'steel',t:'Steel structure and walkway for tank storage',c:'Cannon Puntana SA · Design Engineer · 2017–2018',img:'steel-walkway',s:'Designed a steel structure on HEB 200 columns with a walkway giving access to dozens of storage tanks.',
+ prob:'A storage area needed a structure to hold and give access to a first line of 14 tanks of 4,000 litres, two lines of 19 tanks of 2,000 litres each, and space for further tanks on legs.',
+ did:['Designed the steel structure on HEB 200 columns.','Designed the walkway that runs along the structure, giving access to every tank.','Modelled the structure in Autodesk Advance Steel and Inventor, and produced the tank layout with a human figure for scale and an animated walk-around.'],
+ tools:'Autodesk Advance Steel · Autodesk Inventor',res:'A complete 3D model and layout of the structure, walkway and tank arrangement.',note:'The last image is a university project, from the project-based steel structure work I did during my degree.',
+ g:[['steel-walkway','Structure and walkway (render)'],['video:steel-walkway','Walk-around animation of the structure'],['steel-tanks','Tank layout with a person for scale'],['steel-tower','University project: elevated water-tank support structure (drawing in Spanish)']]},
+{id:'autosal',t:'Robotic milling cell and Cartesian gantry',c:'Autosal SA · Process Engineer · 2021–2022',img:'gantry-1',s:'Upgraded a robotic milling cell for refrigerator parts, and designed a suction-cup gantry to move refrigerators between lines.',
+ prob:'A home appliance plant needed a faster, more reliable robotic cell for machining refrigerator interior parts, and a way to transfer refrigerators between production lines.',
+ did:['Robotic milling cell: reworked the cell layout, defined new milling paths and improved operator safety.','Cartesian gantry robot with suction cups: took it from concept through mechanical design, component sizing and the bill of materials. This one stayed at design stage and was not built.'],
+ tools:'Autodesk Inventor',res:'Milling cell: shorter cycle time and fewer errors. Gantry: complete mechanical design and BOM.',
+ g:[['gantry-1','Cartesian gantry with suction cups (design)'],['gantry-2','Gantry over the line (design)'],['cell-render-1','Milling cell layout'],['cell-render-2','Milling cell with guarding'],['cell-photo','The cell on the shop floor'],['cell-robot','Robot in the cell']]},
+{id:'ro',t:'Industrial reverse osmosis systems',c:'Tratamientos de Agua SAS · 2018–2021, later projects as independent engineer',img:'ro-filters',s:'Designed industrial water treatment units from layout to manufacturing and installation drawings.',
+ prob:'Industrial clients needed reverse osmosis and filtration units laid out for their sites and documented, ready to manufacture and install.',
+ did:['Designed the units in Autodesk Inventor, from the first layout to the manufacturing and installation drawings.'],
+ tools:'Autodesk Inventor',res:'Units taken from layout to drawings ready for manufacture and installation.',
+ g:[['ro-filters','Twin filter skid (render)'],['ro-plant','Covered treatment plant with water intake (render)'],['ro-ga-1','Reverse osmosis unit, general arrangement (drawing in Spanish)'],['ro-ga-2','Single-vessel unit, general arrangement (drawing in Spanish)'],['ro-ga-3','Large unit with parts list (drawing in Spanish)']],note:'Client names removed from the drawings.'}
+];
+const M=[
+{id:'bottling',t:'Water purification and bottling machine',c:'Tratamientos de Agua SAS · product design',img:'bottling-render',s:'Developed a semi-automatic purification and bottling machine end to end, designed to be displayed to the public.',
+ prob:'The client, a water franchise (DLG), wanted a purification and bottling machine that would stand in front of customers, so it had to look good as well as work reliably.',
+ did:['Developed the machine end to end: structure, aesthetics and layout.','Integrated the sensing and web monitoring into the design.'],
+ tools:'Autodesk Inventor',res:'Taken from concept to a finished machine.',
+ g:[['bottling-render','Machine and bottle station (render)'],['bottling-layout','Store layout drawing (in Spanish)'],['bottling-frame','Internal frame and treatment components'],['bottling-photo-1','Finished machine'],['bottling-photo-2','User interface and dispensing point']]},
+{id:'ozone',t:'Ozone disinfection unit',c:'Tratamientos de Agua SAS · during the pandemic',img:'ozone-card',s:'A disinfection unit developed during the pandemic, from concept to finished product and enclosure.',
+ did:['Developed the product from concept to deployment, including the enclosure design.'],tools:'Autodesk Inventor',g:[['ozone-photo','Finished units'],['ozone-render','Enclosure design (render)']]},
+{id:'crimp',t:'Crimping head',c:'Project-based work · 2021',img:'crimp-render',s:'From a hand sketch to a 3D model and a manufacturing drawing.',
+ did:['Sketched the mechanism by hand, then modelled it and produced the drawing.'],tools:'Autodesk Inventor',g:[['crimp-sketch','Hand sketch of the mechanism'],['crimp-render','3D model'],['crimp-drawing','Drawing (in Spanish)']]}
+];
+const R=[
+{img:'nasa-2026-team',ci:'nasa-2026-team-sq',links:[['https://nasa-space-challenge-seven.vercel.app/','Project site'],['https://www.youtube.com/watch?v=4lr_IZHn3IA','Project video']],tag:'Global Nominee · 1st place locally · Team leader',t:'NASA Space Apps Challenge 2026',p:'First place at my venue, the largest local event in Latin America, with “Water-risk-based crop rotation”: estimating groundwater from NASA satellite data to recommend crops and help mitigate flooding.'},
+{img:'nasa-2025-team',ci:'nasa-2025-team-sq',tag:'Global Nominee · 2nd place locally · Team leader',t:'NASA Space Apps Challenge 2025',p:'Characterising snowpack condition with SAR satellite data to anticipate snowmelt. I led a different team, which was also named Global Nominee.'},
+{img:'award-innova',ci:'award-innova-sq',links:[['https://noticias.ulp.edu.ar/tecnologia/entregaron-el-premio-a-la-innovacion-sanluisena-6836','News article (in Spanish)']],tag:'Overall winner · Premio a la Innovación Sanluiseña 2025',t:'HARDuino, my thesis project',p:'An open-source industrial PLC to make automation more accessible. The award came with an office at the San Luis Knowledge Industry Park, business-model training and contact with industry, where the idea grew into KAIROX.'},
+{img:'naves-demo',ci:'naves-demo-sq',tag:'Selected with KAIROX',t:'NAVES, IAE Business School',p:'Advanced entrepreneurship programme covering leadership, problem analysis and teamwork.'}
+];
+const S=[['talk-innova','talk-innova','Presenting at the Provincial Innovation Award'],['kairox-install-43','kairox-install','Commissioning a KAIROX unit on site'],['graduation-speech','graduation-speech','Speaking at my graduation'],['nasa-2026-work-43','nasa-2026-work','With my team at NASA Space Apps 2026']];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pic=(n,a,fit,pos)=>`<img src="img/${n}-sm.webp" alt="${esc(a)}" loading="lazy" decoding="async"${fit?' class="fit"':''}${pos?` style="object-position:${pos}"`:''}>`;
+const card=w=>`<button class="card" data-id="${w.id}" aria-haspopup="dialog">${w.img?`<div class="pic">${pic(w.img,w.t,w.fit,w.pos)}</div>`:w.svg?`<div class="pic">${w.svg}</div>`:''}<div class="txt"><h3>${esc(w.t)}</h3><div class="ctx">${esc(w.c)}</div><p>${esc(w.s)}</p>${w.g.length?'<span class="more">View project →</span>':''}</div></button>`;
+document.getElementById('featured').innerHTML=W.map(card).join('');
+document.getElementById('minor').innerHTML=M.map(card).join('');
+document.getElementById('rec').innerHTML=R.map(r=>`<article class="rc"><button class="zoom" data-full="${r.img}" aria-label="Enlarge photo: ${esc(r.t)}"><img src="img/${r.ci}.webp" alt="${esc(r.t)}" loading="lazy"></button><div class="txt"><div class="tag">${esc(r.tag)}</div><h3>${esc(r.t)}</h3><p>${esc(r.p)}</p>${r.links?`<div class="links">${r.links.map(([u,l])=>`<a href="${u}" target="_blank" rel="noopener">${esc(l)} ↗</a>`).join('')}</div>`:''}</div></article>`).join('');
+document.getElementById('strip').innerHTML=S.map(([t,n,c])=>`<figure><button class="zoom" data-full="${n}" aria-label="Enlarge photo: ${esc(c)}"><img src="img/${t===n?n+'-sm':t}.webp" alt="${esc(c)}" loading="lazy"></button><figcaption>${esc(c)}</figcaption></figure>`).join('');
+const all=[...W,...M],dlg=document.getElementById('dlg'),tr=document.getElementById('tr'),gc=document.getElementById('gc');
+let cur=0,n=0;
+const slide=([k,c])=>{let m;if(k==='svg:flow')m=FLOW;else if(k.startsWith('video:')){const v=k.slice(6);m=`<video src="img/${v}.mp4" poster="img/${v}-poster.webp" controls muted playsinline loop preload="none"></video>`}else m=`<img src="img/${k}.webp" alt="${esc(c)}" loading="lazy" decoding="async">`;return `<figure class="slide"><div class="frame">${m}</div><figcaption class="cap">${esc(c)}${/Spanish/.test(c)?` <a class="vlink" href="img/${k}.webp" target="_blank" rel="noopener">Open full size</a>`:''}</figcaption></figure>`};
+const count=()=>{gc.textContent=n?`${cur+1} of ${n}`:''};
+const go=i=>{if(!n)return;cur=(i+n)%n;tr.children[cur].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'nearest',inline:'start'});count()};
+const open=(id,push)=>{const w=all.find(x=>x.id===id);if(!w)return;
+ document.getElementById('dt').textContent=w.t;document.getElementById('dc').textContent=w.c;
+ tr.innerHTML=w.g.map(slide).join('');n=w.g.length;cur=0;count();
+ document.querySelector('.gal').style.display=n?'':'none';
+ document.getElementById('di').innerHTML=(w.prob?`<h4>The problem</h4><p>${esc(w.prob)}</p>`:`<h4>Summary</h4><p>${esc(w.s)}</p>`)+`<h4>What I did</h4><ul>${w.did.map(d=>`<li>${esc(d)}</li>`).join('')}</ul><h4>Tools</h4><p>${esc(w.tools)}</p>`+(w.res?`<h4>Result</h4><p>${esc(w.res)}</p>`:'')+(w.note?`<p class="note">${esc(w.note)}</p>`:'');
+ dlg.classList.remove('solo');document.querySelector('.gnav').hidden=n<2;if(!dlg.open)dlg.showModal();dlg.scrollTop=0;tr.scrollLeft=0;if(push!==false&&location.hash!=='#'+id)history.replaceState(null,'','#'+id)};
+const lb=(full,alt)=>{document.getElementById('dt').textContent=alt;document.getElementById('dc').textContent='';tr.innerHTML=slide([full,alt]);n=1;cur=0;count();document.querySelector('.gal').style.display='';document.getElementById('di').innerHTML='';dlg.classList.add('solo');document.querySelector('.gnav').hidden=true;if(!dlg.open)dlg.showModal();dlg.scrollTop=0};
+document.addEventListener('click',e=>{const c=e.target.closest('.card');if(c){open(c.dataset.id);return}const z=e.target.closest('.zoom');if(z)lb(z.dataset.full,z.querySelector('img').alt)});
+document.getElementById('dx').onclick=()=>dlg.close();
+const cp=document.getElementById('copy');cp.onclick=async()=>{try{await navigator.clipboard.writeText('facusibona97@gmail.com');cp.textContent='Copied'}catch(e){const r=document.createRange();r.selectNodeContents(cp.parentNode.firstChild);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);cp.textContent='Selected'}setTimeout(()=>cp.textContent='Copy',2000)};
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('close',()=>{tr.querySelectorAll('video').forEach(v=>v.pause());if(location.hash&&all.some(w=>'#'+w.id===location.hash))history.replaceState(null,'',location.pathname+location.search)});
+document.getElementById('gp').onclick=()=>go(cur-1);document.getElementById('gn').onclick=()=>go(cur+1);
+dlg.addEventListener('keydown',e=>{if(e.target.tagName==='VIDEO')return;if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}});
+const sync=()=>{const w=tr.clientWidth;if(w){cur=Math.round(tr.scrollLeft/(w+12));count()}};
+tr.addEventListener('scroll',()=>{clearTimeout(tr._t);tr._t=setTimeout(sync,80)});
+const fromHash=()=>{const h=location.hash.slice(1);if(all.some(w=>w.id===h))open(h,false)};
+addEventListener('hashchange',fromHash);fromHash();
+}
+</script>
+</body>
+</html>
